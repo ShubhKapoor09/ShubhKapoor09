@@ -1,7 +1,7 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shubh%20Kapoor&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Electronics%20%26%20Communication%20Engineer%20%E2%80%A2%20Autonomous%20Systems%20%E2%80%A2%20VLSI&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Shubh%20Kapoor&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=ECE%20%7C%20Autonomous%20Systems%20%7C%20VLSI&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=2C9CDB&center=true&vCenter=true&width=640&lines=Vision-guided+UAV+interception+%40+IIT+Kanpur;RISC-V+SoC%3A+C+firmware+%E2%86%92+Sky130+GDSII;Guidance+%E2%80%A2+Control+%E2%80%A2+Computer+Vision;Always+building+something+new+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG"/></a>
 
