@@ -111,9 +111,6 @@ An RV32I **picorv32** SoC (RAM, UART, GPIO, timer) running bare-metal C. The CPU
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ShubhKapoor09&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhKapoor09&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117"/>
-  <br/>
   <img src="https://streak-stats.demolab.com?user=ShubhKapoor09&theme=tokyonight&hide_border=true&background=0d1117" />
 </div>
 
